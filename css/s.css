@@ -1,0 +1,258 @@
+
+/* Réinitialisation des styles */
+body, h1, h2, h3, p, ul, li {
+    margin: 0;
+    padding: 0;
+}
+
+/* Police de caractères */
+body {
+    font-family: 'Montserrat Alternates', sans-serif;
+}
+
+/* En-tête */
+.header {
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+}
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 600;
+    text-decoration: none;
+    color: #fff;
+}
+
+/* Menu de navigation */
+.products-menu a {
+    color: #fff;
+    text-decoration: none;
+    margin-right: 20px;
+}
+
+/* Icônes utilisateur */
+.user-menu i {
+    font-size: 20px;
+    color: #fff;
+    margin-right: 10px;
+}
+
+/* Bannière */
+.banner {
+    background-image: url('images/banner.jpg');
+    background-size: cover;
+    text-align: center;
+    padding: 100px 0;
+    color: #fff;
+}
+
+.banner-intro h2 {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.banner-intro span {
+    font-size: 18px;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+
+.arrow {
+    font-size: 16px;
+    text-decoration: none;
+    color: #fff;
+    border-bottom: 1px solid #fff;
+    padding-bottom: 5px;
+}
+
+/* Section Tendance */
+.tendance h3 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+/* Section Tendance */
+.tendance {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+
+.tendance-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.tendance-txt {
+    flex: 1;
+    padding: 20px;
+}
+
+.tendance-txt h3 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.tendance-txt p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #333;
+}
+
+.arrow {
+    font-size: 16px;
+    text-decoration: none;
+    color: #333;
+    border-bottom: 1px solid #333;
+    padding-bottom: 5px;
+}
+
+.tendance-img {
+    flex: 1;
+    padding: 20px;
+}
+
+.tendance-img img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+/* Styles spécifiques pour la version mobile */
+@media screen and (max-width: 768px) {
+    .tendance {
+        flex-direction: column;
+    }
+
+    .tendance-item {
+        flex-direction: column;
+    }
+
+    .tendance-txt, .tendance-img {
+        padding: 10px;
+    }
+}
+
+
+/* Section Nouveaux Arrivages */
+.products {
+    margin-top: 50px;
+}
+
+.products h2 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.products-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.product {
+    flex-basis: calc(33.33% - 20px);
+    margin-bottom: 20px;
+    text-decoration: none;
+    color: #333;
+    position: relative;
+}
+
+.product img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.product-brand {
+    font-size: 14px;
+    font-weight: 400;
+    margin-bottom: 5px;
+}
+
+.product-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.product-price {
+    font-size: 14px;
+    font-weight: 400;
+    color: #888;
+}
+
+/* Styles spécifiques pour la version mobile */
+@media screen and (max-width: 768px) {
+    .product {
+        flex-basis: 100%;
+    }
+}
+/* styles.css (suite) */
+
+/* Section Nouveaux Arrivages */
+.products {
+    margin-top: 50px;
+}
+
+.products h2 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.products-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.product {
+    flex-basis: calc(33.33% - 20px);
+    margin-bottom: 20px;
+    text-decoration: none;
+    color: #333;
+    position: relative;
+}
+
+.product img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.product-brand {
+    font-size: 14px;
+    font-weight: 400;
+    margin-bottom: 5px;
+}
+
+.product-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.product-price {
+    font-size: 14px;
+    font-weight: 400;
+    color: #888;
+}
+
+/* Styles spécifiques pour la version mobile */
+@media screen and (max-width: 768px) {
+    .product {
+        flex-basis: 100%;
+    }
+}
